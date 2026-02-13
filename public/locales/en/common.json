@@ -1,0 +1,19 @@
+{
+    "nav": {
+        "home": "Home",
+        "docs": "Documentation",
+        "api": "API Reference"
+    },
+    "search": {
+        "placeholder": "Search documentation...",
+        "noResults": "No results found."
+    },
+    "theme": {
+        "toggle": "Toggle theme"
+    },
+    "feedback": {
+        "title": "Was this page helpful?",
+        "submit": "Submit Feedback",
+        "success": "Thank you for your feedback!"
+    }
+}
